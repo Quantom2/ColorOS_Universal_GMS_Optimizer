@@ -1,0 +1,6 @@
+id=Quantom_GMS_Optimizer
+name=ColorOS Universal GMS Optimizer
+version=1.0
+versionCode=10
+author=Quantom (a.k.a. Quantom2)
+description=Patches Google Play services app and ColorOS specific files to make certain GMS processes/services to be able to be battery optimized
